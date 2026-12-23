@@ -1,0 +1,26 @@
+name: rusdi_deck
+description: "Deck pribadi di HP untuk mengendalikan PC."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  crypto: ^3.0.8
+  flutter:
+    sdk: flutter
+  qr: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/logo.webp
+  fonts:
+    - family: Lucide
+      fonts:
+        - asset: fonts/Lucide.ttf
